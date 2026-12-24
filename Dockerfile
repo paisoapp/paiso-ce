@@ -9,7 +9,7 @@
 # Base images are pinned by digest, so the same commit builds on the same
 # base; Dependabot's Docker updates move the digests. Node 24 is the current
 # LTS line (Node 20 reached end of life on 2026-04-30).
-FROM node:24-alpine@sha256:8a32c8cf649a49915a66e81e7a609223c708d0adabf288ee3f4077d765542f85 AS web
+FROM node:24-alpine@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f AS web
 WORKDIR /web
 COPY frontend/package.json frontend/package-lock.json ./
 RUN npm ci --ignore-scripts
